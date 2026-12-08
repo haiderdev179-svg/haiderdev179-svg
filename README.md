@@ -6,7 +6,7 @@ I'm a GenAI engineer and I build AI products, mostly in TypeScript with Next.js.
 
 ## 🛠️ Things I've built
 
-💬 [Clarix](https://github.com/haiderdev179-svg/clarix) is a chat app that works with more than one model. It streams responses, calls tools and bills by usage. It runs on Next.js, LangGraph and Postgres.
+💬 [Clarix](https://github.com/haiderdev179-svg/clarix) is a chat app that works with more than one model. It streams responses, calls tools, tracks token usage and has a paid plan. It runs on Next.js, LangGraph and Postgres.
 
 🎙️ [Voxlee](https://github.com/haiderdev179-svg/voxlee) is a voice tutor you talk to in real time, using the Gemini Live API over WebSockets with short-lived auth tokens.
 
