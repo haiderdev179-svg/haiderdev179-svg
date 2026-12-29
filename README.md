@@ -1,6 +1,6 @@
 # Haider Ali 👋
 
-I'm a AI engineer and I build AI products, mostly in TypeScript with Next.js.
+I'm an AI engineer and I build AI products, mostly in TypeScript with Next.js.
 
 🚀 I'm the founder of [CloseCove](https://closecove.com), AI automation for local businesses: recovering missed calls, booking appointments and winning back customers. You can try the [live demo](https://demo.closecove.com).
 
@@ -31,6 +31,7 @@ I'm a AI engineer and I build AI products, mostly in TypeScript with Next.js.
 
 ## 📫 Contact
 
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-12784a?style=for-the-badge)](https://haider.closecove.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/haider-ali-genai-developer/)
 [![Facebook](https://img.shields.io/badge/Facebook-0866FF?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/profile.php?id=61593851586050)
 [![Website](https://img.shields.io/badge/closecove.com-111111?style=for-the-badge)](https://closecove.com)
